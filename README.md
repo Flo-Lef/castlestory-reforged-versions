@@ -1,7 +1,11 @@
-# Castle Story Reforged : versions
+# Castle Story Reforged
 
-Ce dépôt recevra les versions compilées de Castle Story Reforged, que le lanceur télécharge et met à jour.
+Castle Story, sur un moteur récent : plus fluide, plus rapide à charger, avec des menus refaits. Version d'essai, pour Windows.
 
-- **Rien n'est publié pour l'instant** : tous les canaux sont fermés.
-- Il ne contient ni code source (il est privé), ni fichier du jeu d'origine. Il faut posséder Castle Story.
-- L'installation passera par le lanceur, quand un canal sera ouvert : il n'y a rien à télécharger ici à la main.
+**[Voir la page et télécharger](https://flo-lef.github.io/castlestory-reforged-versions/)**
+
+- Il faut posséder Castle Story sur Steam. Le jeu Steam n'est jamais modifié.
+- Les notes de chaque version sont dans [Releases](https://github.com/Flo-Lef/castlestory-reforged-versions/releases).
+- Ce dépôt ne contient ni code source (il est privé), ni fichier du jeu d'origine.
+
+Projet de fan, sans lien avec Sauropod Studio. Castle Story appartient à Sauropod Studio.
