@@ -149,6 +149,8 @@ Projet de fan, sans lien avec Sauropod Studio. Castle Story appartient à Saurop
 fetch("https://api.github.com/repos/Flo-Lef/castlestory-reforged-versions/releases?per_page=10")
   .then(function (r) { return r.ok ? r.json() : []; })
   .then(function (versions) {
+    // GitHub ne rend pas toujours la plus récente en premier : on trie par date de mise en ligne.
+    versions.sort(function (a, b) { return (b.published_at || "") < (a.published_at || "") ? -1 : 1; });
     for (var i = 0; i < versions.length; i++) {
       var v = versions[i];
       if (v.draft) continue;
